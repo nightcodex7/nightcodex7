@@ -1,3 +1,5 @@
+<div align="center">
+
 <h1>nightcodex7</h1>
 
 <p>DevOps, DevSecOps, Cloud, and Linux</p>
@@ -22,13 +24,6 @@
 
 <h3>Projects</h3>
 
-<a href="https://github.com/nightcodex7/yala">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/yala-dark.png" />
-    <img align="right" width="210" src="./assets/yala-light.png" alt="YALA router dashboard" />
-  </picture>
-</a>
-
 <h4>
   <a href="https://github.com/nightcodex7/yala"><img src="https://raw.githubusercontent.com/nightcodex7/yala/main/assets/images/app_logo.png" width="22" height="22" align="absmiddle" alt="YALA logo" /></a>
   &nbsp;<a href="https://github.com/nightcodex7/yala">YALA</a>
@@ -39,11 +34,14 @@
   Connects straight to your router with no cloud account or tracking.
 </p>
 
-<ul>
-  <li>Live traffic and connected clients</li>
-  <li>Wi-Fi, DNS, firewall, and VPN controls</li>
-  <li>Logs, diagnostics, and package updates</li>
-</ul>
+<p>
+  <a href="https://github.com/nightcodex7/yala">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/yala-dark.png" />
+      <img width="220" src="./assets/yala-light.png" alt="YALA router dashboard" />
+    </picture>
+  </a>
+</p>
 
 <p>
   <a href="https://github.com/nightcodex7/yala/releases/latest"><img src="https://img.shields.io/github/v/release/nightcodex7/yala?style=flat-square&amp;label=release&amp;color=30363d&amp;labelColor=555555" alt="release" /></a>
@@ -60,7 +58,6 @@
   <a href="https://github.com/nightcodex7/yala/releases">iOS Beta</a>
 </p>
 
-<br clear="right" />
 <br />
 
 <h3>Contributions</h3>
@@ -71,3 +68,5 @@
     <img src="./assets/contributions-light.svg" alt="336 total GitHub contributions" />
   </picture>
 </p>
+
+</div>
