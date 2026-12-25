@@ -13,8 +13,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,bash,linux,docker,kubernetes,jenkins,ansible,terraform,python,git&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=aws,bash,linux,docker,kubernetes,jenkins,ansible,terraform,python,git&amp;theme=light" alt="AWS, Bash, Linux, Docker, Kubernetes, Jenkins, Ansible, Terraform, Python, Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cbash%2Clinux%2Cdocker%2Ckubernetes%2Cjenkins%2Cansible%2Cterraform%2Cpython%2Cgit&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=aws%2Cbash%2Clinux%2Cdocker%2Ckubernetes%2Cjenkins%2Cansible%2Cterraform%2Cpython%2Cgit&amp;theme=light" alt="AWS, Bash, Linux, Docker, Kubernetes, Jenkins, Ansible, Terraform, Python, Git" />
   </picture>
 </p>
 
@@ -22,8 +22,12 @@
 
 <h3>Projects</h3>
 
-<a href="https://github.com/nightcodex7/yala"><img align="right" width="210" src="./assets/yala-dark.png#gh-dark-mode-only" alt="YALA router dashboard" /></a>
-<a href="https://github.com/nightcodex7/yala"><img align="right" width="210" src="./assets/yala-light.png#gh-light-mode-only" alt="YALA router dashboard" /></a>
+<a href="https://github.com/nightcodex7/yala">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/yala-dark.png" />
+    <img align="right" width="210" src="./assets/yala-light.png" alt="YALA router dashboard" />
+  </picture>
+</a>
 
 <h4>
   <a href="https://github.com/nightcodex7/yala"><img src="https://raw.githubusercontent.com/nightcodex7/yala/main/assets/images/app_logo.png" width="22" height="22" align="absmiddle" alt="YALA logo" /></a>
